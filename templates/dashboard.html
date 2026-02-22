@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Dashboard</title>
+</head>
+<body>
+    <h2>Attendance Records</h2>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Time</th>
+            <th>Date</th>
+        </tr>
+        {% for r in records %}
+        <tr>
+            <td>{{ r.Name }}</td>
+            <td>{{ r.Time }}</td>
+            <td>{{ r.Date }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
